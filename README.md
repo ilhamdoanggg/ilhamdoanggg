@@ -1,57 +1,75 @@
+# Hi there, I'm Ilham! 👋
 
-# Hi there, I'm Ilham Doang! 👋
-
-Welcome to my GitHub profile! I'm a passionate developer with an interest in building innovative solutions and contributing to open-source projects.
-
-## 🚀 About Me
-
-- **Name:** Ilham
-- **Location:** [Your Location]
-- **Occupation:** [Your Occupation or Title]
-- **Interests:** [Your Interests, e.g., Web Development, Machine Learning, Open Source, etc.]
-- **Hobbies:** [Your Hobbies, e.g., Coding, Reading, Traveling, etc.]
-
-## 🛠️ Technologies & Tools
-
-Here are some of the technologies and tools I work with:
-
-- **Languages:** [List of languages, e.g., JavaScript, Python, Java, etc.]
-- **Frameworks/Libraries:** [List of frameworks and libraries, e.g., React, Node.js, Django, etc.]
-- **Tools:** [List of tools, e.g., Git, Docker, VS Code, etc.]
-- **Databases:** [List of databases, e.g., MySQL, MongoDB, PostgreSQL, etc.]
-
-## 📈 GitHub Stats
-![Ilham's GitHub stats](https://github-readme-stats.vercel.app/api?username=ilhamdoanggg&show_icons=true&theme=transparent)
-![Ilham's GitHub stats](https://github-readme-stats.vercel.app/api?username=ilhamdoanggg&show_icons=true&theme=radical)
-
-## 🔗 Connect with Me
-
-Feel free to reach out to me on the following platforms:
-
-- [LinkedIn](https://www.linkedin.com/in/your-linkedin-profile)
-- [Twitter](https://twitter.com/your-twitter-handle)
-- [Personal Website](https://your-website.com)
-
-## 💻 Projects
-
-Here are some of the projects I've worked on:
-
-- **[Project Name](https://github.com/ilhamdoanggg/project-name):** Brief description of the project.
-- **[Project Name](https://github.com/ilhamdoanggg/project-name):** Brief description of the project.
-- **[Project Name](https://github.com/ilhamdoanggg/project-name):** Brief description of the project.
-
-## 🤝 Contributions
-
-I love collaborating on open-source projects. Here are some repositories I've contributed to:
-
-- **[Repository Name](https://github.com/owner/repository-name):** Brief description of your contribution.
-- **[Repository Name](https://github.com/owner/repository-name):** Brief description of your contribution.
-- **[Repository Name](https://github.com/owner/repository-name):** Brief description of your contribution.
-
-## 📫 How to Reach Me
-
-You can contact me via email at [your-email@example.com]. I'm always open to discussing new projects, collaborations, or opportunities.
+Welcome to my GitHub profile! I'm a passionate developer focused on building impactful digital solutions, exploring marine tech & geospatial systems, and contributing to open-source software.
 
 ---
 
-Thank you for visiting my GitHub profile! Have a great day! 😊
+## 🚀 About Me
+
+- 👨‍💻 **Role:** Full-Stack & Mobile Developer
+- 📍 **Location:** Indonesia
+- 💡 **Interests:** Web & Mobile Development, Maritime Tech (IoT & GIS), Real-time Systems, UI/UX Design
+- 🎯 **Current Focus:** Building offline-first navigation, maritime safety systems, and community platforms
+- ⚡ **Hobbies:** Coding, Exploring Tech, and Fishing 🎣
+
+---
+
+## 🛠️ Technologies & Tools
+
+Here are the technologies, frameworks, and tools I work with:
+
+- **Languages:** Dart, TypeScript, JavaScript, SQL, Python
+- **Mobile Development:** Flutter, React Native
+- **Frontend & Web:** React, Next.js, Tailwind CSS
+- **Backend & Database:** Node.js, PostgreSQL (PostGIS), Redis, SQLite
+- **DevOps & Cloud:** Docker, Git, GitHub Actions, Firebase
+- **Mapping & GIS:** Leaflet, Mapbox, OpenStreetMap
+
+---
+
+## 🌟 Featured Project
+
+### ⚓ [KawanMancing](https://github.com/ilhamdoanggg/kawan-mancing) — Maritime Safety & Fishing Trip Platform
+> *"Berangkat Senang, Pulang Tenang"*
+
+An integrated maritime ecosystem connecting anglers, boat captains, crew, and emergency responders (SAR).
+- 🚤 **Boat Charter & Open Trip Sharing:** Flexible private bookings and slot-sharing matchmaking for anglers.
+- 🌊 **Meteo-Ocean & Solunar Calendar:** Real-time wave height, wind vectors, tidal charts, and moon-phase feeding index.
+- 🚨 **Safety First & Offline LKP:** Offline-first GPS telemetry logging, automated E-Manifest, Dead-Man switch, and instant SAR Rescue Dossier generator.
+- 📱 **Tech Stack:** Flutter / React Native, Next.js Dashboard, PostgreSQL + PostGIS, Leaflet.
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ilhamdoanggg&show_icons=true&theme=radical&hide_border=true" alt="Ilham's GitHub stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilhamdoanggg&layout=compact&theme=radical&hide_border=true" alt="Top Languages" width="48%" />
+</p>
+
+---
+
+## 💻 Other Projects
+
+- **[Project Name](https://github.com/ilhamdoanggg/project-name):** Brief description of another project or web app you've built.
+- **[Project Name](https://github.com/ilhamdoanggg/project-name):** Brief description of another project or repository.
+
+---
+
+## 🔗 Connect with Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/your-linkedin-profile" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://twitter.com/your-twitter-handle" target="_blank">
+    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
+  </a>
+  <a href="mailto:your-email@example.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+---
+
+*Thank you for visiting my profile! Let's build something awesome together.* 🚀
