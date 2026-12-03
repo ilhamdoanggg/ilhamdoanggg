@@ -25,14 +25,4 @@ Full-Stack & Mobile Software Engineer building high-reliability web systems, mar
 - **DevOps & Quality:** Docker, Git, GitHub Actions, SonarQube
 
 ---
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ilhamdoanggg&show_icons=true&theme=radical&hide_border=true" alt="Ilham's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilhamdoanggg&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="165" />
-</p>
-
----
-
 *Always open to collaborating on open-source tools, geospatial systems, and interesting backend challenges.* 🚀
